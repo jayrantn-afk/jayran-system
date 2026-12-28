@@ -1,3 +1,9 @@
+<script>
+    (() => {
+        const params = new URLSearchParams(location.search);
+        if (!params.get("client") && !params.get("quote")) location.replace("/myfinance/");
+    })();
+</script>
 <title>杰冉影像工作室 | V3.1</title>
 <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script> 
 <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script> 
